@@ -146,6 +146,7 @@ module.exports = {
                         { type: 'html', value: '<span class="dropdown-heading"><b>Challenge data</b></span>' },
                         { type: 'doc', label: 'CLIP1', docId: 'clip1/data/data' },
                         { type: 'doc', label: 'CLIP2', docId: 'clip2/data/data' },
+                        { label: 'CadenzaWoodwind', href: 'https://zenodo.org/records/14335552' },
 
                         { type: 'html', value: '<hr class="dropdown-separator">' },
 

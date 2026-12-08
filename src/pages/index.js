@@ -167,7 +167,10 @@ function ArchiveNotice() {
         challenges are no longer running and submissions are closed.<br />
 
         The team are working to continue to improve music for those with hearing loss through new projects.
+          <br />
+          <Link to="/blog/project-ended">Read our farewell message →</Link>
       </div>
+
   );
 }
 
