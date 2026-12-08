@@ -44,6 +44,7 @@ module.exports = {
                  'clip2/take_part/FAQs',
              ],
          },
+         'clip2/results'
      ],
     tutorialSidebar_clip1: [
         'clip1/intro',

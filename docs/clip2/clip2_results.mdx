@@ -1,0 +1,23 @@
+---
+id: results
+title: Results
+sidebar_label: Results
+sidebar_position: 2
+---
+
+import ResultsDisplay from "/src/components/ResultsDisplay";
+import all_data from "/clip2_results.json";
+
+
+The CLIP2 Cadenza Challenge is now complete.
+Results are shown in the table below.
+
+Teams invited to submit a paper to ICASSP 2027 Grand Challenge are marked with *.
+These were selected according to the average evaluation RMSE score and the team's availability to attend to ICASSP 2027 in Toronto, Canada.
+
+:::warning[Description papers]
+All description papers are available bellow except papers from teams invited to ICASSP 2027, which will be available after acceptances of the final version.
+:::
+
+<ResultsDisplay all_data={ all_data } />
+

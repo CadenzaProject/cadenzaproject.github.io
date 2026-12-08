@@ -1,0 +1,90 @@
+{
+  "defaultSort": {
+    "field": "eRMSE",
+    "direction": "asc"
+  },
+  "format":
+  [
+    {
+      "dataField": "rank",
+      "text": "rank",
+      "sort": false
+    },
+    {
+      "dataField": "id",
+      "text": "System",
+      "sort": false
+    },
+    {
+      "dataField": "paper",
+      "text": "Paper",
+      "type": "Link"
+    },
+    {
+      "dataField": "ref_text",
+      "text": "Ref Text",
+      "sort": false
+    },
+    {
+      "dataField": "unproc",
+      "text": "Unproc Signal",
+      "sort": false
+    },
+    {
+      "dataField": "severity",
+      "text": "HL Severity",
+      "sort": false
+    },
+    {
+      "dataField": "dRMSE",
+      "text": "Dev RMSE",
+      "sort": true,
+      "min": 14
+    },
+
+    {
+      "dataField": "eRMSE",
+      "text": "Eval RMSE",
+      "sort": true,
+      "min": 14
+    },
+    {
+      "dataField": "ecorr",
+      "text": "Eval Corr",
+      "sort": true,
+      "min": 0.4
+    }
+  ],
+  "data":
+  [
+    {"rank":1, "id": "T053 *" ,"ref_text": "Yes", "unproc": "Yes", "severity": "No", "dRMSE": 14.84, "eRMSE": 15.98, "ecorr": 0.85, "paper":"" },
+    {"rank":2, "id": "T057" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "Yes" ,"dRMSE": 15.27 ,"eRMSE": 16.06 ,"ecorr": 0.85 ,"paper":"/reports/clip2/T057.pdf" },
+    {"rank":3, "id": "T052" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "Yes" ,"dRMSE": 15.22 ,"eRMSE": 16.17 ,"ecorr": 0.85 ,"paper":"/reports/clip2/T052.pdf" },
+    {"rank":4, "id": "T043 *" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.37 ,"eRMSE": 16.18 ,"ecorr": 0.85 ,"paper":"" },
+    {"rank":5, "id": "T049 *" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.42 ,"eRMSE": 16.22 ,"ecorr": 0.85 ,"paper":"" },
+    {"rank":6, "id": "T044 *" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.62 ,"eRMSE": 16.25 ,"ecorr": 0.85 ,"paper":"" },
+    {"rank":7, "id": "T033 *" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.45 ,"eRMSE": 16.25 ,"ecorr": 0.84 ,"paper":"" },
+    {"rank":8, "id": "T019" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.29 ,"eRMSE": 16.26 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T019.pdf" },
+    {"rank":9, "id": "T023" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "Yes" ,"dRMSE": 15.9 ,"eRMSE": 16.3 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T023.pdf" },
+    {"rank":10, "id": "T018" ,"ref_text": "Yes" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 15.6 ,"eRMSE": 16.37 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T018.pdf" },
+    {"rank":11, "id": "T046" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.73 ,"eRMSE": 16.45 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T046.pdf" },
+    {"rank":12, "id": "T037" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.6 ,"eRMSE": 16.47 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T037.pdf" },
+    {"rank":13, "id": "T040" ,"ref_text": "Yes" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 15.57 ,"eRMSE": 16.52 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T040.pdf" },
+    {"rank":14, "id": "T045" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 16.09 ,"eRMSE": 16.6 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T045.pdf" },
+    {"rank":15, "id": "T042" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 16.06 ,"eRMSE": 16.65 ,"ecorr": 0.84 ,"paper":"/reports/clip2/T042.pdf" },
+    {"rank":16, "id": "T062" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 16.28 ,"eRMSE": 16.84 ,"ecorr": 0.83 ,"paper":"/reports/clip2/T062.pdf" },
+    {"rank":17, "id": "T011" ,"ref_text": "Yes" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 16.06 ,"eRMSE": 16.86 ,"ecorr": 0.83 ,"paper":"/reports/clip2/T011.pdf" },
+    {"rank":18, "id": "T013" ,"ref_text": "No" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 16.29 ,"eRMSE": 17.08 ,"ecorr": 0.83 ,"paper":"/reports/clip2/T013.pdf" },
+    {"rank":19, "id": "T030" ,"ref_text": "Yes" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 16.46 ,"eRMSE": 17.18 ,"ecorr": 0.82 ,"paper":"/reports/clip2/T030.pdf" },
+    {"rank":20, "id": "T021" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 16.96 ,"eRMSE": 17.33 ,"ecorr": 0.82 ,"paper":"/reports/clip2/T021.pdf" },
+    {"rank":21, "id": "T039" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 15.7 ,"eRMSE": 17.45 ,"ecorr": 0.82 ,"paper":"/reports/clip2/T039.pdf" },
+    {"rank":22, "id": "T061" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 16.76 ,"eRMSE": 17.49 ,"ecorr": 0.82 ,"paper":"/reports/clip2/T061.pdf" },
+    {"rank":23, "id": "T055" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 18.02 ,"eRMSE": 17.79 ,"ecorr": 0.81 ,"paper":"/reports/clip2/T055.pdf" },
+    {"rank":24, "id": "T048" ,"ref_text": "No" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 18.33 ,"eRMSE": 18.02 ,"ecorr": 0.8 ,"paper":"/reports/clip2/T048.pdf" },
+    {"rank":25, "id": "Baseline-BE" ,"ref_text": "No" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 18.34 ,"eRMSE": 18.08 ,"ecorr": 0.8 ,"paper":"" },
+    {"rank":26, "id": "Baseline-Mono" ,"ref_text": "No" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 18.45 ,"eRMSE": 18.19 ,"ecorr": 0.8 ,"paper":"" },
+    {"rank":27, "id": "T041" ,"ref_text": "Yes" ,"unproc": "Yes" ,"severity": "No" ,"dRMSE": 18.23 ,"eRMSE": 18.36 ,"ecorr": 0.8 ,"paper":"/reports/clip2/T041.pdf" },
+    {"rank":28, "id": "T047" ,"ref_text": "Yes" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 18.51 ,"eRMSE": 19.22 ,"ecorr": 0.78 ,"paper":"/reports/clip2/T047.pdf" },
+    {"rank":29, "id": "T059" ,"ref_text": "Yes" ,"unproc": "No" ,"severity": "No" ,"dRMSE": 26.57 ,"eRMSE": 26.34 ,"ecorr": 0.51 ,"paper":"/reports/clip2/T059.pdf" }
+  ]
+}
