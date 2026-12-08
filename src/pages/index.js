@@ -10,17 +10,92 @@ import Box from "@mui/material/Box";
 const TEAM_PHOTO = "/img/team_photo.jpg";
 
 const TEAM = [
-  { name: "Dr Rebecca Vos", url: "https://www.salford.ac.uk/our-staff/rebecca-vos" },
-  { name: "Prof Trevor Cox", url: "https://www.salford.ac.uk/our-staff/trevor-cox" },
-  { name: "Prof Michael Akeroyd", url: "https://www.nottingham.ac.uk/medicine/people/michael.akeroyd" },
-  { name: "Prof Jon Barker", url: "https://www.sheffield.ac.uk/dcs/people/academic/jon-barker" },
-  { name: "Dr William Whitmer", url: "https://www.nottingham.ac.uk/medicine/people/bill.whitmer" },
-  { name: "Dr Gerardo Roa-Dabike", url: "https://sheffield.ac.uk/cs/people/research-staff/gerardo-roa-dabike" },
-  { name: "Prof Alinka Greasley", url: "https://ahc.leeds.ac.uk/music/staff/286/dr-alinka-greasley" },
-  { name: "Dr Scott Bannister", url: "https://research.manchester.ac.uk/en/persons/scott-bannister/" },
-  { name: "Dr Simone Graetzer", url: "https://www.salford.ac.uk/our-staff/simone-graetzer" },
-  { name: "Dr Bruno Fazenda", url: "https://www.salford.ac.uk/our-staff/bruno-fazenda" }
+  { name: "Dr Rebecca Vos", url: "https://www.salford.ac.uk/our-staff/rebecca-vos", x: 10,  w: 14, y: 30  },
+  { name: "Prof Trevor Cox", url: "https://www.salford.ac.uk/our-staff/trevor-cox", x: 24, w: 14, y: 19  },
+  { name: "Prof Michael Akeroyd", url: "https://www.nottingham.ac.uk/medicine/people/michael.akeroyd",  x: 34, w: 9, y: 32  },
+  { name: "Prof Jon Barker", url: "https://www.sheffield.ac.uk/dcs/people/academic/jon-barker", x: 41, w: 12,  y: 23  },
+  { name: "Dr William Whitmer", url: "https://www.nottingham.ac.uk/medicine/people/bill.whitmer" , x: 49, w: 16, y: 27 },
+  { name: "Dr Gerardo Roa-Dabike", url: "https://sheffield.ac.uk/cs/people/research-staff/gerardo-roa-dabike",  x: 55, w: 11, y: 27  },
+  { name: "Prof Alinka Greasley", url: "https://ahc.leeds.ac.uk/music/staff/286/dr-alinka-greasley" , x: 60, w: 13 ,  y: 32},
+  { name: "Dr Scott Bannister", url: "https://research.manchester.ac.uk/en/persons/scott-bannister/",  x: 67, w: 11 ,  y: 28  },
+  { name: "Dr Simone Graetzer", url: "https://www.salford.ac.uk/our-staff/simone-graetzer",  x: 76, w: 11, y: 35  },
+  { name: "Dr Bruno Fazenda", url: "https://www.salford.ac.uk/our-staff/bruno-fazenda",  x: 90, w: 13, y: 32 }
 ];
+
+function TeamPhoto() {
+  const { siteConfig } = useDocusaurusContext();
+  const photoUrl = useBaseUrl(TEAM_PHOTO);
+  const [active, setActive] = React.useState(null);
+  const person = active !== null ? TEAM[active] : null;
+
+  return (
+      <>
+        <header
+            className={clsx("hero hero--primary", styles.heroBanner)}
+            style={{
+              backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(${photoUrl})`,
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+              minHeight: "65vh",
+              display: "flex",
+              alignItems: "flex-start",
+              paddingTop: "1rem",
+              position: "relative",
+              overflow: "hidden",
+            }}
+        >
+          {/* Spotlight: clear oval, everything around it darkened */}
+          <div
+              aria-hidden="true"
+              style={{
+                position: "absolute",
+                top: person ? `${person.y}%` : "30%",
+                bottom: "-10%",
+                left: person ? `${person.x - person.w / 2}%` : "50%",
+                width: person ? `${person.w}%` : "0%",
+                borderRadius: "50% 50% 0 0",
+                boxShadow: "0 0 0 200vmax rgba(0,0,0,0.55)",
+                opacity: person ? 1 : 0,
+                transition: "left 0.25s, width 0.25s, top 0.25s, opacity 0.25s",
+                pointerEvents: "none",
+                zIndex: 1,
+              }}
+          />
+          <div className="container" style={{ position: "relative", zIndex: 2 }}>
+            <h1 className="hero__title">{siteConfig.title}</h1>
+            <p className="hero__subtitle">{siteConfig.tagline}</p>
+          </div>
+        </header>
+
+        <p
+            style={{
+              textAlign: "center",
+              fontSize: "0.9rem",
+              margin: "0.75rem 1.5rem 0",
+            }}
+        >
+          <b>Left to right: </b>
+          {TEAM.map((p, i) => (
+              <React.Fragment key={p.name}>
+                <a
+                    href={p.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onMouseEnter={() => setActive(i)}
+                    onMouseLeave={() => setActive(null)}
+                    onFocus={() => setActive(i)}
+                    onBlur={() => setActive(null)}
+
+                >
+                  {p.name}
+                </a>
+                {i < TEAM.length - 1 ? ", " : "."}
+              </React.Fragment>
+          ))}
+        </p>
+      </>
+  );
+}
 
 function TeamCaption() {
   return (
@@ -87,9 +162,11 @@ function HomepageHeader() {
 function ArchiveNotice() {
   return (
       <div className="alert alert--success" role="note" style={{ marginBottom: "2rem" }}>
-        <b>This project has now ended.</b> <br /> This website is kept as an archive of
+        <b>EPSRC Funding for the Cadenza project how now ended.</b> <br /> This website is kept as an archive of
         the Cadenza challenge descriptions, rules, data and results. The
-        challenges are no longer running and submissions are closed.
+        challenges are no longer running and submissions are closed.<br />
+
+        The team are working to continue to improve music for those with hearing loss through new projects.
       </div>
   );
 }
@@ -101,8 +178,9 @@ export default function Home() {
       title={`Hello from ${siteConfig.title}`}
       description="Description will go into a meta tag in <head />"
     >
-      <HomepageHeader />
-      <TeamCaption />
+      {/*<HomepageHeader />*/}
+      {/*<TeamCaption />*/}
+      <TeamPhoto />
       <main>
         <div>
           <Box sx={{ py: 6, px: 6 }}>

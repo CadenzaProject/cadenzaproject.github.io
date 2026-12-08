@@ -143,13 +143,15 @@ module.exports = {
                     label: 'Datasets',
                     position: 'right',
                     items: [
-                        { type: 'html', value: '<span class="dropdown-heading">Challenge data</span>' },
-                        { label: 'CLIP1', to: '/docs/clip1/data' },
-                        { label: 'CLIP2', to: '/docs/clip2/data' },
+                        { type: 'html', value: '<span class="dropdown-heading"><b>Challenge data</b></span>' },
+                        { type: 'doc', label: 'CLIP1', docId: 'clip1/data/data' },
+                        { type: 'doc', label: 'CLIP2', docId: 'clip2/data/data' },
 
                         { type: 'html', value: '<hr class="dropdown-separator">' },
 
-                        { type: 'html', value: '<span class="dropdown-heading">Participant submissions</span>' },
+                        { type: 'html', value: '<span class="dropdown-heading"><b>Participant submissions</b></span>' },
+
+                        { label: 'CAD2 Task2 submissions', href: 'https://zenodo.org/records/24975709' },
                         { label: 'CAD2 Task2 submissions', href: 'https://zenodo.org/records/15586082' },
                         { label: 'ICASSP 2024 submissions', href: 'https://zenodo.org/records/13285031' },
                         { label: 'CAD1 Task1 submissions', href: 'https://zenodo.org/records/15738909' },
