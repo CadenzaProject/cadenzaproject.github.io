@@ -162,7 +162,7 @@ function HomepageHeader() {
 function ArchiveNotice() {
   return (
       <div className="alert alert--success" role="note" style={{ marginBottom: "2rem" }}>
-        <b>EPSRC Funding for the Cadenza project how now ended.</b> <br /> This website is kept as an archive of
+        <b>EPSRC Funding for the Cadenza project has now ended.</b> <br /> This website is kept as an archive of
         the Cadenza challenge descriptions, rules, data and results. The
         challenges are no longer running and submissions are closed.<br />
 

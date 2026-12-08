@@ -11,7 +11,7 @@ import rehypeKatex from 'rehype-katex';
 
 module.exports = {
     title: 'The Cadenza Project',
-    tagline: 'Improving music listening for those with hearing impairment',
+    tagline: 'Improving music listening for those with hearing loss',
     url: 'https://cadenzaproject.github.io/',
     baseUrl: '/',
     onBrokenLinks: 'throw',
