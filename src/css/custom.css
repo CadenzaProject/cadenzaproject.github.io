@@ -16,6 +16,10 @@
     --ifm-color-primary-lightest: #4fddbf;
     --ifm-code-font-size: 95%;
     --ifm-font-size-base: 18px;
+
+    --ifm-navbar-background-color: #25c2a0;  /* your green */
+    --ifm-navbar-link-color: #000000;
+    --ifm-navbar-link-hover-color: #ffffff;
 }
 
 .docusaurus-highlight-code-line {

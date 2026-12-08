@@ -87,14 +87,14 @@ module.exports = {
     // emoji from https://emojipedia.org/
     themeConfig: {
         // Uncomment the following code to add the announcement bar
-        announcementBar: {
-            id: 'announcement',
-            content:
-                "🎉 <a href='https://cadenzachallenge.org/docs/clip2/intro'>CLIP2 has been officially accepted as an ICASSP 2027 Grand Challenge!</a> 🎉",
-            backgroundColor: '#a2dea2',
-            textColor: '#070707',
-            isCloseable: false,
-        },
+        // announcementBar: {
+        //     id: 'announcement',
+        //     content:
+        //         "🎉 <a href='https://cadenzachallenge.org/docs/clip2/intro'>CLIP2 has been officially accepted as an ICASSP 2027 Grand Challenge!</a> 🎉",
+        //     backgroundColor: '#a2dea2',
+        //     textColor: '#070707',
+        //     isCloseable: false,
+        // },
         blog: {
             sidebar: {
                 groupByYear: true,
@@ -118,11 +118,11 @@ module.exports = {
                     items: [
                         {
                             to: '/docs/clip2/intro',
-                            label: 'CLIP2',
+                            label: 'CLIP2 - ICASSP 2027 GC',
                                             },
                         {
                             to: '/docs/clip1/intro',
-                            label: 'ICASSP 2026 CLIP1',
+                            label: 'CLIP1 - ICASSP 2026 GC',
                         },
                         {
                             to: '/docs/cadenza2/intro',
@@ -143,15 +143,17 @@ module.exports = {
                     label: 'Datasets',
                     position: 'right',
                     items: [
-                        {
-                            to: '/docs/clip2/data/data',
-                            label: 'CLIP2',
-                        },
-                        {
-                            to: '/docs/clip1/data/data',
-                            label: 'CLIP1',
-                        }
-                    ]
+                        { type: 'html', value: '<span class="dropdown-heading">Challenge data</span>' },
+                        { label: 'CLIP1', to: '/docs/clip1/data' },
+                        { label: 'CLIP2', to: '/docs/clip2/data' },
+
+                        { type: 'html', value: '<hr class="dropdown-separator">' },
+
+                        { type: 'html', value: '<span class="dropdown-heading">Participant submissions</span>' },
+                        { label: 'CAD2 Task2 submissions', href: 'https://zenodo.org/records/15586082' },
+                        { label: 'ICASSP 2024 submissions', href: 'https://zenodo.org/records/13285031' },
+                        { label: 'CAD1 Task1 submissions', href: 'https://zenodo.org/records/15738909' },
+                    ],
                 },
                 {
                     type: 'dropdown',
