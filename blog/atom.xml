@@ -2,11 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cadenzaproject.github.io/blog</id>
     <title>The Cadenza Project Blog</title>
-    <updated>2026-05-18T00:00:00.000Z</updated>
+    <updated>2026-12-08T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://cadenzaproject.github.io/blog"/>
     <subtitle>The Cadenza Project Blog</subtitle>
     <icon>https://cadenzaproject.github.io/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[The Cadenza project has ended]]></title>
+        <id>https://cadenzaproject.github.io/blog/project-ended</id>
+        <link href="https://cadenzaproject.github.io/blog/project-ended"/>
+        <updated>2026-12-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[EPSRC funding for the Cadenza project has now ended, and with it our programme of challenges.]]></summary>
+        <content type="html"><![CDATA[<p>EPSRC funding for the Cadenza project has now ended, and with it our programme of challenges.
+This website will stay online as an archive of the Cadenza challenge descriptions, rules, data
+and results. The challenges are no longer running and submissions are closed.</p>
+<!-- -->
+<h2 class="anchor anchorTargetHideOnScrollNavbar_vjPI" id="what-we-did">What we did<a href="https://cadenzaproject.github.io/blog/project-ended#what-we-did" class="hash-link" aria-label="Direct link to What we did" title="Direct link to What we did" translate="no">​</a></h2>
+<p>Over the life of the project we set out to understand what music personalised for someone with a
+hearing loss should sound like, and to build an international research community to work on it.
+We did this mainly through open machine learning challenges:</p>
+<table><thead><tr><th>Challenge</th><th>Year</th><th>Task</th><th>Participation</th></tr></thead><tbody><tr><td><a class="" href="https://cadenzaproject.github.io/docs/cadenza1/cc1_intro">CAD1</a></td><td>2023</td><td>Demixing/remixing pop music for (1) headphone and (2) car listening</td><td>9 entrants</td></tr><tr><td><a class="" href="https://cadenzaproject.github.io/docs/icassp_2024/intro">ICASSP 2024 Grand Challenge</a></td><td>2023-24</td><td>Demixing/remixing music for listening over loudspeakers via hearing aids</td><td>17 entrants</td></tr><tr><td><a class="" href="https://cadenzaproject.github.io/docs/cadenza2/intro">CAD2</a></td><td>2024</td><td>(1) Improving lyric intelligibility; (2) rebalancing classical ensembles</td><td>11 entrants</td></tr><tr><td><a class="" href="https://cadenzaproject.github.io/docs/clip1/intro">CLIP1 - ICASSP 2026 Grand Challenge</a></td><td>2025</td><td>Predicting lyric intelligibility</td><td>22 teams</td></tr><tr><td><a class="" href="https://cadenzaproject.github.io/docs/clip2/intro">CLIP2 - ICASSP 2027 Grand Challenge</a></td><td>2026</td><td>Predicting lyric intelligibility</td><td>27 teams</td></tr></tbody></table>
+<p>Alongside the challenges we:</p>
+<ul>
+<li class="">released open datasets, including the CLIP dataset of 11,072 song excerpts with lyric
+intelligibility scores, and the Cadenza Woodwind dataset of synthesised quartets;</li>
+<li class="">worked with a sensory panel of hearing aid users to define what audio quality means for
+listeners with hearing loss;</li>
+<li class="">ran Cadenza workshops in 2023 and 2025, ICASSP Special sessions in 2024, 2026 and 2027, and a research concert with Manchester Camerata
+at the Stoller Hall in October 2026;</li>
+<li class="">shared software tools through <a href="https://github.com/claritychallenge/clarity" target="_blank" rel="noopener noreferrer" class="">PyClarity</a>,
+and learning resources for people new to hearing and music research.</li>
+</ul>
+<h2 class="anchor anchorTargetHideOnScrollNavbar_vjPI" id="thank-you">Thank you<a href="https://cadenzaproject.github.io/blog/project-ended#thank-you" class="hash-link" aria-label="Direct link to Thank you" title="Direct link to Thank you" translate="no">​</a></h2>
+<p>A huge thank you to everyone who entered a challenge, joined our listener panels, came to our
+workshops and concert, or used our data and tools. Thank you also to our funder, EPSRC, and to
+our partners BBC R&amp;D, Logitech, RNID and Oldenburg University.</p>
+<h2 class="anchor anchorTargetHideOnScrollNavbar_vjPI" id="whats-next">What's next<a href="https://cadenzaproject.github.io/blog/project-ended#whats-next" class="hash-link" aria-label="Direct link to What's next" title="Direct link to What's next" translate="no">​</a></h2>
+<p>The team is continuing to work on improving music for people with hearing loss through new
+projects. All challenge data, baselines and results remain available from this site, from
+<a href="https://zenodo.org/search?q=cadenza" target="_blank" rel="noopener noreferrer" class="">Zenodo</a> and from our
+<a href="https://github.com/cadenzaproject" target="_blank" rel="noopener noreferrer" class="">GitHub</a>. Past discussions are still available in the
+<a href="https://groups.google.com/g/cadenza-challenge" target="_blank" rel="noopener noreferrer" class="">Google group</a>.</p>
+<p>-- The Cadenza team</p>]]></content>
+        <author>
+            <name>Gerardo Roa</name>
+            <uri>https://www.sheffield.ac.uk/cs/people/research-staff/gerardo-roa-dabike</uri>
+        </author>
+        <category label="cadenza" term="cadenza"/>
+        <category label="hello" term="hello"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Research Concert]]></title>
         <id>https://cadenzaproject.github.io/blog/Concert</id>
