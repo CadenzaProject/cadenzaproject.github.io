@@ -150,7 +150,6 @@ module.exports = {
                         { type: 'html', value: '<hr class="dropdown-separator">' },
 
                         { type: 'html', value: '<span class="dropdown-heading"><b>Participant submissions</b></span>' },
-
                         { label: 'CAD2 Task2 submissions', href: 'https://zenodo.org/records/24975709' },
                         { label: 'CAD2 Task2 submissions', href: 'https://zenodo.org/records/15586082' },
                         { label: 'ICASSP 2024 submissions', href: 'https://zenodo.org/records/13285031' },
