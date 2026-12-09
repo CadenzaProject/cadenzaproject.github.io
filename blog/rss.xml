@@ -34,6 +34,34 @@ at the Stoller Hall in October 2026;</li>
 <li class="">shared software tools through <a href="https://github.com/claritychallenge/clarity" target="_blank" rel="noopener noreferrer" class="">PyClarity</a>,
 and learning resources for people new to hearing and music research.</li>
 </ul>
+<h2 class="anchor anchorTargetHideOnScrollNavbar_vjPI" id="publications">Publications<a href="https://cadenzaproject.github.io/blog/project-ended#publications" class="hash-link" aria-label="Direct link to Publications" title="Direct link to Publications" translate="no">​</a></h2>
+<p>If you use Cadenza data or tools, please cite the relevant papers below. The full list is on our
+<a class="" href="https://cadenzaproject.github.io/publications">Publications</a> page.</p>
+<p><strong>Listener studies</strong></p>
+<ul>
+<li class="">The First Cadenza Challenge: Perceptual Evaluation of Machine Learning Systems to Improve Audio Quality of Popular Music for Those with Hearing Loss. (2026) Trends in Hearing, 30, 23312165251408761.
+<a href="https://doi.org/10.1177/23312165251408761" target="_blank" rel="noopener noreferrer" class="">doi: 10.1177/23312165251408761</a></li>
+<li class="">Muddy, muddled, or muffled? Understanding the perception of audio quality in music by hearing aid users. (2024) Frontiers in Psychology, 15.
+<a href="https://doi.org/10.3389/fpsyg.2024.1310176" target="_blank" rel="noopener noreferrer" class="">doi: 10.3389/fpsyg.2024.1310176</a></li>
+</ul>
+<p><strong>Challenge overviews</strong></p>
+<ul>
+<li class="">The First Cadenza Challenges: Using Machine Learning Competitions to Improve Music for Listeners With a Hearing Loss. (2025) IEEE Open Journal of Signal Processing, 6, 722–734.
+<a href="https://doi.org/10.1109/OJSP.2025.3578299" target="_blank" rel="noopener noreferrer" class="">doi: 10.1109/OJSP.2025.3578299</a></li>
+<li class="">The ICASSP SP Cadenza Challenge: Music Demixing/Remixing for Hearing Aids. (2024) 2024 IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW).
+<a href="https://doi.org/10.1109/ICASSPW62465.2024.10626340" target="_blank" rel="noopener noreferrer" class="">doi: 10.1109/ICASSPW62465.2024.10626340</a></li>
+<li class="">Overview of the ICASSP 2026 Cadenza Challenge: Predicting Lyric Intelligibility. (2026) 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 21757–21759.
+<a href="https://doi.org/10.1109/ICASSP55912.2026.11463231" target="_blank" rel="noopener noreferrer" class="">doi: 10.1109/ICASSP55912.2026.11463231</a></li>
+</ul>
+<p><strong>Datasets</strong></p>
+<ul>
+<li class="">The Cadenza Woodwind dataset: Synthesised quartets for music information retrieval and machine learning. (2024) In Data in Brief (Vol. 57, p. 111199).
+<a href="https://doi.org/10.1016/j.dib.2024.111199" target="_blank" rel="noopener noreferrer" class="">doi: 10.1016/j.dib.2024.111199</a></li>
+<li class="">The Cadenza Lyric Intelligibility Prediction (CLIP) Dataset. (2026) In Data in Brief (p. 112466).
+<a href="https://doi.org/10.1016/j.dib.2026.112466" target="_blank" rel="noopener noreferrer" class="">doi: 10.1016/j.dib.2026.112466</a></li>
+</ul>
+<p><em>More papers from the project are in preparation and will be added to the
+<a class="" href="https://cadenzaproject.github.io/publications">Publications</a> page as they are published.</em></p>
 <h2 class="anchor anchorTargetHideOnScrollNavbar_vjPI" id="thank-you">Thank you<a href="https://cadenzaproject.github.io/blog/project-ended#thank-you" class="hash-link" aria-label="Direct link to Thank you" title="Direct link to Thank you" translate="no">​</a></h2>
 <p>A huge thank you to everyone who entered a challenge, joined our listener panels, came to our
 workshops and concert, or used our data and tools. Thank you also to our funder, EPSRC, and to
