@@ -38,6 +38,40 @@ Alongside the challenges we:
 - shared software tools through [PyClarity](https://github.com/claritychallenge/clarity),
   and learning resources for people new to hearing and music research.
 
+## Publications
+
+If you use Cadenza data or tools, please cite the relevant papers below. The full list is on our
+[Publications](/publications) page.
+
+**Listener studies**
+
+- The First Cadenza Challenge: Perceptual Evaluation of Machine Learning Systems to Improve Audio Quality of Popular Music for Those with Hearing Loss. (2026) Trends in Hearing, 30, 23312165251408761.
+  [doi: 10.1177/23312165251408761](https://doi.org/10.1177/23312165251408761)
+- Muddy, muddled, or muffled? Understanding the perception of audio quality in music by hearing aid users. (2024) Frontiers in Psychology, 15.
+  [doi: 10.3389/fpsyg.2024.1310176](https://doi.org/10.3389/fpsyg.2024.1310176)
+
+
+**Challenge overviews**
+
+- The First Cadenza Challenges: Using Machine Learning Competitions to Improve Music for Listeners With a Hearing Loss. (2025) IEEE Open Journal of Signal Processing, 6, 722–734.
+  [doi: 10.1109/OJSP.2025.3578299](https://doi.org/10.1109/OJSP.2025.3578299)
+- The ICASSP SP Cadenza Challenge: Music Demixing/Remixing for Hearing Aids. (2024) 2024 IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW).
+  [doi: 10.1109/ICASSPW62465.2024.10626340](https://doi.org/10.1109/ICASSPW62465.2024.10626340)
+- Overview of the ICASSP 2026 Cadenza Challenge: Predicting Lyric Intelligibility. (2026) 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 21757–21759.
+  [doi: 10.1109/ICASSP55912.2026.11463231](https://doi.org/10.1109/ICASSP55912.2026.11463231)
+
+
+
+**Datasets**
+
+- The Cadenza Woodwind dataset: Synthesised quartets for music information retrieval and machine learning. (2024) In Data in Brief (Vol. 57, p. 111199).
+  [doi: 10.1016/j.dib.2024.111199](https://doi.org/10.1016/j.dib.2024.111199)
+- The Cadenza Lyric Intelligibility Prediction (CLIP) Dataset. (2026) In Data in Brief (p. 112466).
+  [doi: 10.1016/j.dib.2026.112466](https://doi.org/10.1016/j.dib.2026.112466)
+
+*More papers from the project are in preparation and will be added to the
+[Publications](/publications) page as they are published.*
+
 ## Thank you
 
 A huge thank you to everyone who entered a challenge, joined our listener panels, came to our
